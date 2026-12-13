@@ -1,0 +1,3 @@
+Model,Jumlah fitur,Val F1 (mean±std),Waktu training/seed (s),Waktu pencarian GA (s)
+A Baseline LSTM,14,0.5574 ± 0.0176,n/a,-
+B GA+LSTM,8,0.7654 ± 0.0661,n/a,607 (rata-rata/run)
